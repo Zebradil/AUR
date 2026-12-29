@@ -1,4 +1,4 @@
-FROM ghcr.io/archlinux/archlinux:base-devel-20261130.0.633059@sha256:bf562bec73126a5431e4bda780503cac6bc3b6a7d1d68d2c65efec35cc11581a
+FROM ghcr.io/archlinux/archlinux:base-devel-20261229.0.656108@sha256:20faa2c296e825bdef504ae099e133661d6f0d52b05202f9461e2f354045fdbf
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
