@@ -50,7 +50,7 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - name: Set pending commit status
-        uses: myrotvorets/set-commit-status-action@dd45b08f6e98e40e50434562901303010e0f68ec # master
+        uses: myrotvorets/set-commit-status-action@5ba2ee08faa1ab00315078155dd5ad945af325f2 # master
         with:
           status: pending
   build_and_push_image:
@@ -246,7 +246,7 @@ jobs:
           allowed-skips: update_packages
           jobs: ${{ toJSON(needs) }}
       - name: Set final commit status
-        uses: myrotvorets/set-commit-status-action@dd45b08f6e98e40e50434562901303010e0f68ec # master
+        uses: myrotvorets/set-commit-status-action@5ba2ee08faa1ab00315078155dd5ad945af325f2 # master
         if: always()
         with:
           status: ${{ steps.overall_status.outputs.result }}
